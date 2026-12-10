@@ -1,0 +1,3 @@
+# runtime pins for menu-brookhaven-2026 (6yem-b35adb)
+click>=8,<9
+# kkgj-3909
