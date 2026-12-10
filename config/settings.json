@@ -1,0 +1,15 @@
+{
+  "build": "6yem-b35adb",
+  "stack": [
+    "java",
+    "csharp",
+    "python"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 879,
+  "rev": "tq34-aebe"
+}
